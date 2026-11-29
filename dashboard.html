@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTU - AP6 Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- ===== HEADER ===== -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/logo.png" alt="CTU Logo">
+                <div>
+                    <h3>CTU - Cebu Technological University</h3>
+                    <p>AP6 - Cross-Platform Script Development Technology• 1st Semester</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <span class="user-info" id="userInfo">👋 Welcome!</span>
+                <button class="btn-logout" id="logoutBtn">Logout</button>
+            </div>
+        </header>
+        
+        <!-- ===== MAIN CONTENT ===== -->
+        <div class="main-content">
+            <!-- ===== SIDEBAR ===== -->
+            <aside class="sidebar">
+                <div class="sidebar-profile">
+                    <div class="profile-avatar">👤</div>
+                    <div class="profile-name" id="profileName">Student</div>
+                    <div class="profile-role">BSIT 4th Year</div>
+                </div>
+                
+                <nav class="sidebar-nav">
+                    <div class="nav-section">
+                        <div class="nav-section-title">📚 Dashboard</div>
+                        <a href="#" class="nav-link active" data-tab="tab-overview">
+                            <span>🏠</span> Overview
+                        </a>
+                    </div>
+                    
+                    <!-- I. JavaScript Basics -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">I. JavaScript Basics</div>
+                        <a href="#" class="nav-link" data-tab="tab-variables">
+                            <span>🔤</span> Variables
+                        </a>
+                        <a href="#" class="nav-link" data-tab="tab-objects">
+                            <span>📦</span> Objects
+                        </a>
+                        <a href="#" class="nav-link" data-tab="tab-arrays">
+                            <span>🗂️</span> Arrays
+                        </a>
+                        <a href="#" class="nav-link" data-tab="tab-functions">
+                            <span>⚡</span> Functions
+                        </a>
+                    </div>
+                    
+                    <!-- II. JavaScript Design Patterns and jQuery Fundamentals -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">II. Design Patterns &amp; jQuery</div>
+                        <a href="#" class="nav-link" data-tab="tab-factory">
+                            <span>🏭</span> Factory Pattern 
+                        </a>
+                        <a href="#" class="nav-link" data-tab="tab-singleton">
+                            <span>🔒</span> Singleton Pattern 
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-strategy">
+                            <span>🎯</span> Strategy Pattern <span class="badge-coming">Wk 3-4</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-module">
+                            <span>📦</span> Module Pattern <span class="badge-coming">Wk 3-4</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-jquery-fundamentals">
+                            <span>🔍</span> jQuery Fundamentals <span class="badge-coming">Wk 3-4</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-jquery-selectors">
+                            <span>🎯</span> jQuery Selectors <span class="badge-coming">Wk 3-4</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-jquery-dom">
+                            <span>🖱️</span> DOM Manipulation with jQuery <span class="badge-coming">Wk 3-4</span>
+                        </a>
+                    </div>
+                    
+                    <!-- III. Script Modularization, jQuery, and JavaScript Frontend Design -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">III. Modularization &amp; Frontend</div>
+                        <a href="#" class="nav-link disabled" data-tab="tab-modularization-benefits">
+                            <span>📋</span> Benefits of Modularization <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-commonjs">
+                            <span>📦</span> CommonJS Module System <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-amd">
+                            <span>🔄</span> AMD Module System <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-jquery-events">
+                            <span>🎯</span> jQuery Event Handling <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-jquery-ajax">
+                            <span>🌐</span> jQuery AJAX <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-frontend-design">
+                            <span>🎨</span> Frontend Design (Plugins) <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-enhance-web">
+                            <span>🚀</span> Enhancing Web Pages <span class="badge-coming">Wk 6-8</span>
+                        </a>
+                    </div>
+                    
+                    <!-- IV. Backbone.js -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">IV. Backbone.js</div>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-overview">
+                            <span>📖</span> Overview of Backbone.js <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-setup">
+                            <span>⚙️</span> Setting Up Environment <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-views">
+                            <span>👁️</span> Views <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-events">
+                            <span>⚡</span> Events <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-models">
+                            <span>📊</span> Models <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-collections">
+                            <span>📚</span> Collections <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-backbone-routers">
+                            <span>🚦</span> Routers <span class="badge-coming">Wk 10-12</span>
+                        </a>
+                    </div>
+                    
+                    <!-- V. Node.js -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">V. Node.js</div>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-overview">
+                            <span>📖</span> Overview of Node.js <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-setup">
+                            <span>⚙️</span> Setting Up Environment <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-http">
+                            <span>🌐</span> HTTP Module <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-fs">
+                            <span>📁</span> File System <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-npm">
+                            <span>📦</span> NPM <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-events">
+                            <span>⚡</span> Events <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-nodejs-upload">
+                            <span>📤</span> Upload Files <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                    </div>
+                    
+                    <!-- VI. Script Deployment and Packaging -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">VI. Script Deployment</div>
+                        <a href="#" class="nav-link disabled" data-tab="tab-deployment-client-server">
+                            <span>🖥️</span> Client-Server Architecture <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-deployment-cloud">
+                            <span>☁️</span> Introduction to Cloud Server <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-deployment-application">
+                            <span>📱</span> Application to Deploy <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                        <a href="#" class="nav-link disabled" data-tab="tab-deployment-npm">
+                            <span>📦</span> Deploy NPM Packages <span class="badge-coming">Wk 14-17</span>
+                        </a>
+                    </div>
+                </nav>
+            </aside>
+            
+            <!-- ===== CONTENT AREA ===== -->
+            <div class="content-area">
+                <!-- ===== TAB: OVERVIEW ===== -->
+                <div id="tab-overview" class="tab-content active">
+                    <div id="overviewContent"></div>
+                </div>
+                
+                <!-- ===== TAB: VARIABLES ===== -->
+                <div id="tab-variables" class="tab-content">
+                    <div id="variablesLesson"></div>
+                </div>
+                
+                <!-- ===== TAB: OBJECTS ===== -->
+                <div id="tab-objects" class="tab-content">
+                    <div id="objectsLesson"></div>
+                </div>
+                
+                <!-- ===== TAB: ARRAYS ===== -->
+                <div id="tab-arrays" class="tab-content">
+                    <div id="arraysLesson"></div>
+                </div>
+                
+                <!-- ===== TAB: FUNCTIONS ===== -->
+                <div id="tab-functions" class="tab-content">
+                    <div id="functionsLesson"></div>
+                </div>
+                
+                <!-- ===== FUTURE TABS - II. Design Patterns & jQuery ===== -->
+                <div id="tab-factory" class="tab-content">
+                    <div id="factoryLesson"></div>
+                </div>
+                
+                <div id="tab-singleton" class="tab-content">
+                    <div id="singletonLesson"></div>
+                </div>
+                
+                <div id="tab-strategy" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🎯</div>
+                        <h2>Strategy Pattern</h2>
+                        <p>Behavioral pattern that enables selecting an algorithm's behavior at runtime.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 3-4</span>
+                    </div>
+                </div>
+                
+                <div id="tab-module" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📦</div>
+                        <h2>Module Pattern</h2>
+                        <p>Encapsulation pattern that provides privacy and organization for code.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 3-4</span>
+                    </div>
+                </div>
+                
+                <div id="tab-jquery-fundamentals" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🔍</div>
+                        <h2>jQuery Fundamentals</h2>
+                        <p>Introduction to jQuery library for DOM manipulation and event handling.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 3-4</span>
+                    </div>
+                </div>
+                
+                <div id="tab-jquery-selectors" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🎯</div>
+                        <h2>jQuery Selectors</h2>
+                        <p>Select and manipulate DOM elements using CSS-like syntax.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 3-4</span>
+                    </div>
+                </div>
+                
+                <div id="tab-jquery-dom" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🖱️</div>
+                        <h2>DOM Manipulation with jQuery</h2>
+                        <p>Modify, add, and remove elements using jQuery methods.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 3-4</span>
+                    </div>
+                </div>
+                
+                <!-- ===== FUTURE TABS - III. Modularization & Frontend ===== -->
+                <div id="tab-modularization-benefits" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📋</div>
+                        <h2>Benefits of Script Modularization</h2>
+                        <p>Understand the advantages of modular code structure.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <div id="tab-commonjs" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📦</div>
+                        <h2>CommonJS Module System</h2>
+                        <p>Module system used in Node.js with require() and module.exports.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <div id="tab-amd" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🔄</div>
+                        <h2>AMD Module System</h2>
+                        <p>Asynchronous Module Definition for browser-based JavaScript.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <div id="tab-jquery-events" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🎯</div>
+                        <h2>jQuery Event Handling</h2>
+                        <p>Bind and trigger events using jQuery methods.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <div id="tab-jquery-ajax" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🌐</div>
+                        <h2>jQuery AJAX</h2>
+                        <p>Make asynchronous HTTP requests using jQuery.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <div id="tab-frontend-design" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🎨</div>
+                        <h2>Frontend Design (jQuery Plugins)</h2>
+                        <p>Use and create jQuery plugins and extensions.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <div id="tab-enhance-web" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🚀</div>
+                        <h2>Enhancing Web Pages with jQuery</h2>
+                        <p>Apply jQuery to create dynamic and interactive web pages.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 6-8</span>
+                    </div>
+                </div>
+                
+                <!-- ===== FUTURE TABS - IV. Backbone.js ===== -->
+                <div id="tab-backbone-overview" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📖</div>
+                        <h2>Overview of Backbone.js</h2>
+                        <p>Introduction to Backbone.js MVC framework.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <div id="tab-backbone-setup" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">⚙️</div>
+                        <h2>Setting Up Backbone.js Environment</h2>
+                        <p>Configure and install Backbone.js and its dependencies.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <div id="tab-backbone-views" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">👁️</div>
+                        <h2>Backbone Views</h2>
+                        <p>UI representation and event handling in Backbone.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <div id="tab-backbone-events" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">⚡</div>
+                        <h2>Backbone Events</h2>
+                        <p>Event-driven architecture in Backbone.js.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <div id="tab-backbone-models" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📊</div>
+                        <h2>Backbone Models</h2>
+                        <p>Data representation and business logic.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <div id="tab-backbone-collections" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📚</div>
+                        <h2>Backbone Collections</h2>
+                        <p>Group and manage multiple models.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <div id="tab-backbone-routers" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🚦</div>
+                        <h2>Backbone Routers</h2>
+                        <p>URL routing and navigation in Backbone.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 10-12</span>
+                    </div>
+                </div>
+                
+                <!-- ===== FUTURE TABS - V. Node.js ===== -->
+                <div id="tab-nodejs-overview" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📖</div>
+                        <h2>Overview of Node.js</h2>
+                        <p>Introduction to Node.js runtime environment.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-nodejs-setup" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">⚙️</div>
+                        <h2>Setting Up Node.js Environment</h2>
+                        <p>Install and configure Node.js development environment.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-nodejs-http" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🌐</div>
+                        <h2>HTTP Module</h2>
+                        <p>Create HTTP servers and make HTTP requests.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-nodejs-fs" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📁</div>
+                        <h2>File System Module</h2>
+                        <p>Read, write, and manipulate files.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-nodejs-npm" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📦</div>
+                        <h2>NPM (Node Package Manager)</h2>
+                        <p>Manage packages and dependencies.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-nodejs-events" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">⚡</div>
+                        <h2>Events Module</h2>
+                        <p>Event-driven programming in Node.js.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-nodejs-upload" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📤</div>
+                        <h2>Upload Files</h2>
+                        <p>File upload handling in Node.js.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <!-- ===== FUTURE TABS - VI. Script Deployment ===== -->
+                <div id="tab-deployment-client-server" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">🖥️</div>
+                        <h2>Client-Server Architecture</h2>
+                        <p>Understanding the client-server model for web applications.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-deployment-cloud" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">☁️</div>
+                        <h2>Introduction to Cloud Server</h2>
+                        <p>Cloud computing and server deployment basics.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-deployment-application" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📱</div>
+                        <h2>Application to Deploy</h2>
+                        <p>Prepare and deploy your application.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+                
+                <div id="tab-deployment-npm" class="tab-content">
+                    <div class="coming-soon">
+                        <div class="coming-soon-icon">📦</div>
+                        <h2>Deploy NPM Packages</h2>
+                        <p>Publish and manage NPM packages.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                        <span class="coming-status">🔒 Coming Soon - Weeks 14-17</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/lessons/basics.js"></script> 
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</body>
+</html>

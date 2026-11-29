@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTU - Login / Sign Up</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ===== LOGIN / SIGNUP CONTAINER ===== -->
+    <div class="login-wrapper">
+        <div class="login-container">
+            <!-- CTU Logo -->
+            <div class="logo-container">
+                <img src="assets/logo.png" alt="CTU Logo">
+                <h1>CTU - Cebu Technological University</h1>
+                <p>AP6 - Cross-Platform Script Development Technology</p>
+            </div>
+            
+            <!-- ===== TAB NAVIGATION ===== -->
+            <div class="tab-navigation">
+                <button class="tab-login-btn active" onclick="switchTab('login')">
+                    Login
+                </button>
+                <button class="tab-signup-btn" onclick="switchTab('signup')">
+                    Sign Up
+                </button>
+            </div>
+            
+            <!-- ===== LOGIN FORM ===== -->
+            <div class="login-tab">
+                <h2>Login to Your Account</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    </div>
+                    <div id="loginMessage" class="message"></div>
+                    <button type="submit" class="btn-submit">Login</button>
+                </form>
+                <div class="switch-link">
+                    Don't have an account? <a href="#" onclick="switchTab('signup'); return false;">Sign Up</a>
+                </div>
+            </div>
+            
+            <!-- ===== SIGNUP FORM ===== -->
+            <div class="signup-tab" style="display: none;">
+                <h2>Create New Account</h2>
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+                        <input type="text" id="signupName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email Address</label>
+                        <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" placeholder="Create a password (6+ chars)" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupConfirm">Confirm Password</label>
+                        <input type="password" id="signupConfirm" placeholder="Confirm your password" required>
+                    </div>
+                    <div id="signupMessage" class="message"></div>
+                    <button type="submit" class="btn-submit">Create Account</button>
+                </form>
+                <div class="switch-link">
+                    Already have an account? <a href="#" onclick="switchTab('login'); return false;">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
